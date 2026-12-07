@@ -47,9 +47,9 @@
     "url": "157.90.112.60",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "moepi-v-server",
-    "status": "up",
+    "status": "down",
     "uptime": "99.12%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
@@ -58,7 +58,9 @@
     "timeWeek": 119,
     "timeMonth": 127,
     "timeYear": 122,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-07": 0
+    }
   },
   {
     "name": "HypeParty",
