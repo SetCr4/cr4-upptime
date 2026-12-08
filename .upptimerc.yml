@@ -11,10 +11,6 @@ sites:
     check: "tcp-ping"
     url: h.cr4.live
     port: 42022
-  - name: Moepi vServer
-    check: "tcp-ping"
-    url: 157.90.112.60
-    port: 22
   - name: HypeParty
     url: https://hypeparty.net/api/healthcheck?basic=true
   - name: RoleUpdater
