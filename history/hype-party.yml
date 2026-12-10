@@ -1,7 +1,7 @@
 url: https://hypeparty.net/api/healthcheck?basic=true
 status: up
 code: 200
-responseTime: 1021
-lastUpdated: 2026-12-09T07:33:37.641Z
+responseTime: 1062
+lastUpdated: 2026-12-10T11:09:54.258Z
 startTime: 2025-06-26T18:19:50.332Z
 generator: Upptime <https://github.com/upptime/upptime>
